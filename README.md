@@ -9,7 +9,7 @@ A product management case study for **Closho**, a hyperlocal fashion commerce co
 
 - **[Read the Full End to End Product Case Study — Google Docs](https://docs.google.com/document/d/1GjVgEo8LrmybwPjnVDrWXFRm4PPqdXi4fVC_UoKPRqk/edit?usp=sharing)**
 - [Browse the repository documentation](#repository-structure)
-- [View supporting evidence and screenshots](09-evidence/)
+- [View supporting evidence](09-evidence/)
 
 ## Live Product Prototypes
 
@@ -71,9 +71,7 @@ The Admin Panel is the operational control surface described in the case study. 
 
 ## Evidence
 
-The `09-evidence/` directory is reserved for the exported case study PDF and a small set of carefully selected prototype screenshots. Only genuine screenshots from the Closho prototypes and approved document exports should be added.
-
-See [Evidence Guide](09-evidence/README.md) for the exact assets to include.
+The `09-evidence/` directory contains the exported case study PDF and supporting project evidence.
 
 ## Repository Structure
 
@@ -106,8 +104,7 @@ closho-product-case-study/
 │
 ├── 09-evidence/
 │   ├── README.md
-│   ├── CLOSHO-End-to-End-Product-Case-Study.pdf
-│   └── screenshots/
+│   └── CLOSHO-End-to-End-Product-Case-Study.pdf
 │
 ├── 10-governance-and-decisions/
 │   └── risks-and-decision-log.md
