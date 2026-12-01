@@ -1,16 +1,14 @@
 # Closho Evidence
 
-<p align="center">
-  <img src="./Closho_a.png" alt="Closho Customer App" width="100%" />
-</p>
-
 This directory contains the supporting evidence for the Closho End to End Product Case Study.
 
 ## Full Case Study
 
-The exported PDF version of the complete case study is stored here:
+The exported PDF version of the complete case study belongs here:
 
 `CLOSHO-End-to-End-Product-Case-Study.pdf`
+
+The PDF should match the linked Google Docs case study.
 
 ## Project Links
 
