@@ -1,69 +1,134 @@
-# Closho — Product Case Study
+# CLOSHO
+### End to End Product Case Study
 
-A product-management case study for a multi-sided fashion commerce platform connecting customers, independent sellers and platform operations.
+A product management case study for **Closho**, a hyperlocal fashion commerce concept designed to connect customers with nearby fashion stores through product discovery, store selection and local fulfilment.
 
-> **Product status:** Working prototype / product exploration. Closho is not currently a production marketplace. The live prototype is intended to demonstrate proposed customer, seller and admin journeys using a mixture of implemented functionality and clearly identified simulated flows.
+> **Start here:** The complete case study is maintained in Google Docs. This repository provides the project overview, prototype links, supporting product documentation and selected evidence.
 
-## Prototype
+## Project Documentation
 
-- **Customer experience:** https://closho.vercel.app
-- **Admin experience:** https://closho-admin.vercel.app
+- **[Read the Full End to End Product Case Study — Google Docs](https://docs.google.com/document/d/1GjVgEo8LrmybwPjnVDrWXFRm4PPqdXi4fVC_UoKPRqk/edit?usp=sharing)**
+- [Browse the repository documentation](#repository-structure)
+- [View supporting evidence and screenshots](09-evidence/)
 
-Use the **Continue as a Tester** entry point where available to explore the prototype without creating a real customer or administrator account. Tester access is a demonstration environment; it does not grant production permissions or expose live customer, order, seller or payment records. Some actions and records are simulated with sample data.
+## Live Product Prototypes
 
-## Product at a glance
+| Experience | Link | What to explore |
+|---|---|---|
+| Customer App | [Open Closho Customer App](https://closho.vercel.app) | Customer-facing fashion discovery and shopping journey |
+| Admin Panel | [Open Closho Admin Panel](https://closho-admin.vercel.app/login) | Platform operations and administration experience |
 
-Closho explores a multi-store fashion commerce experience with three primary actors:
+**Prototype note:** These links demonstrate the current prototype experience. Sample records and simulated interactions may be present. They should not be interpreted as proof of a fully operational production marketplace.
 
-| Actor | Intended role |
+## Project at a Glance
+
+| Area | Description |
 |---|---|
-| Customer | Discover products, browse the shopping experience, register and manage their account |
-| Seller | Apply to join the marketplace, verify contact details and await platform approval |
-| Platform administrator | Review marketplace operations and manage platform workflows |
+| Product | Closho |
+| Category | Hyperlocal fashion commerce |
+| Product format | Customer App and Admin Panel |
+| Product focus | Nearby fashion discovery, multi-store shopping, store selection and fulfilment operations |
+| Case study scope | Product strategy, customer research plan, personas, journey mapping, competitive analysis, prioritisation, requirements, customer experience, admin operations, business model, GTM and growth |
+| Project owner | Himanshu Rana |
+| Status | Product case study and working prototype |
 
-## Core journeys
+## The Product Opportunity
 
-### Customer
-1. Enter the customer app as a tester to explore, or register with full name, email and password.
-2. Verify the email using a one-time password (OTP).
-3. After successful verification, return to login and authenticate with the registered email and password.
-4. Use the forgot-password flow to request an email OTP and set a replacement password.
-5. View the signed-in customer's own name and email in the profile.
+Closho explores a local-first fashion shopping experience: helping customers discover fashion products from nearby stores while giving the platform a structured way to manage stores, catalogues, orders and fulfilment.
 
-Email OTP is part of the intended account lifecycle. Guest/tester access is separate from registered customer authentication.
+The case study considers two shopping modes:
 
-### Seller
-1. Open the seller registration journey from the admin-facing entry page.
-2. Submit personal and business details, including email, password and GST information.
-3. Complete the email-verification step in the proposed journey.
-4. See the application status as **Pending Approval**.
-5. After a future platform review and approval, use the seller account for the seller-scoped experience.
+- **Nearby mode:** discover eligible products and stores within the serviceable area.
+- **Selected-store mode:** browse products from a chosen store.
 
-The current seller application, OTP step and approval/rejection interactions are prototype demonstrations; they do not create a production seller account or perform a live approval.
+The product work connects the customer experience with the operational requirements needed to support seller onboarding, catalogue and inventory management, order handling, exceptions and platform oversight.
 
-### Administrator and tester
-- The administrator login remains separate from seller registration.
-- Tester mode is a safe demonstration path and must not grant administrator credentials, API tokens or access to live operational data.
-- The tester workspace uses fictional sample data and local-only demonstration interactions.
+## Product Management Work
 
-## Product documentation
+| Workstream | Coverage |
+|---|---|
+| Product vision and strategy | Vision, mission, positioning, objectives and MVP boundaries |
+| Problem discovery | Research objectives, interview guide, probing framework and research integrity |
+| User understanding | Initial segments, illustrative proto-personas, JTBD and persona prioritisation |
+| Customer experience | Future-state journey, empathy-map hypotheses, AEIOU and moments of truth |
+| Market analysis | Market context, competitor categories, feature teardown and SWOT |
+| Opportunity prioritisation | Opportunity backlog, RICE, pain score and impact–effort |
+| Product requirements | PRD-lite, user stories, acceptance criteria, edge cases and success metrics |
+| Customer App | Screen journey, nearby and selected-store flows, shopping rules and recovery paths |
+| Admin Panel | Roles, seller onboarding, catalogue, inventory, order workflows, exceptions and controls |
+| Operating model | Serviceability, radius strategy, fulfilment, rider allocation and delivery economics |
+| Commercial strategy | Business model, pricing hypotheses, unit economics and pilot investment |
+| Launch and growth | GTM, funnel metrics, North Star, retention, growth loops and scale gates |
+| Governance | Risks, dependencies, privacy, responsible operations and decision log |
 
-- [Product Requirements Document](PRD.md)
-- [Prototype flows and implementation boundaries](PROTOTYPE_FLOWS.md)
+## Product Experience
 
-## Product principles
+### Customer App
+The customer experience is designed around discovery and shopping across nearby fashion stores, with a distinct selected-store journey. The case study documents the screen-by-screen journey, shopping-mode rules, acceptance checklist and exception paths.
 
-- Separate customer, seller and administrator roles.
-- Keep guest/tester exploration separate from real account authentication.
-- Make email verification and account recovery explicit in the customer journey.
-- Keep seller onboarding and platform approval distinct from administrator login.
-- Clearly label simulated prototype behavior and avoid implying production readiness.
-- Protect live operational data from tester access.
+### Admin Panel
+The Admin Panel is the operational control surface described in the case study. It covers roles and access, seller onboarding, catalogue and inventory workflows, order and fulfilment operations, cancellations and refunds, dashboard metrics, security controls and MVP-versus-later scope.
 
-## Scope and status
+## Evidence
 
-This repository documents the product concept and prototype journeys. It is not a statement that every described capability is production implemented. The PRD and flow documentation identify intended behavior, prototype demonstrations and outstanding production requirements separately.
+The `09-evidence/` directory is reserved for the exported case study PDF and a small set of carefully selected prototype screenshots. Only genuine screenshots from the Closho prototypes and approved document exports should be added.
 
-## Project ownership
+See [Evidence Guide](09-evidence/README.md) for the exact assets to include.
 
-Product case study maintained by Himanshu Rana.
+## Repository Structure
+
+```text
+closho-product-case-study/
+│
+├── 01-project-overview/
+│   └── overview.md
+│
+├── 02-problem-discovery/
+│   └── research-plan.md
+│
+├── 03-users-and-customer-journey/
+│   └── personas-and-journeys.md
+│
+├── 04-market-and-product-strategy/
+│   └── strategy-and-prioritisation.md
+│
+├── 05-product-requirements/
+│   └── requirements-overview.md
+│
+├── 06-customer-app/
+│   └── customer-experience.md
+│
+├── 07-admin-panel/
+│   └── admin-operations.md
+│
+├── 08-business-model-and-growth/
+│   └── commercial-and-growth-strategy.md
+│
+├── 09-evidence/
+│   ├── README.md
+│   ├── CLOSHO-End-to-End-Product-Case-Study.pdf
+│   └── screenshots/
+│
+├── 10-governance-and-decisions/
+│   └── risks-and-decision-log.md
+│
+├── PRD.md
+├── PROTOTYPE_FLOWS.md
+└── README.md
+```
+
+## Important Scope and Research Notes
+
+- The full Google Docs case study is the primary reference for the complete product analysis.
+- Proto-personas and empathy-map examples are illustrative hypotheses unless separately validated through primary research.
+- Research plans, simulated examples, assumptions and proposed experiments must not be presented as completed customer research or validated results.
+- Commercial scenarios and unit economics are planning assumptions unless supported by actual operating data.
+- The prototypes demonstrate product journeys; they do not establish production readiness, live inventory accuracy, live order fulfilment or real payment operations.
+
+## Project Information
+
+**Project:** Closho  
+**Document:** End to End Product Case Study  
+**Product surfaces:** Customer App and Admin Panel  
+**Category:** Product Management / Hyperlocal Fashion Commerce  
+**Owner:** Himanshu Rana
